@@ -1,5 +1,3 @@
-# Onboarding
-
 Welcome to the Onboarding wiki! The wiki, as the repository, is divided into three different Subsections: Knowledge, Skills and Tools.
 
 1) **Knowledge** comprises of a comprehensive to-read list for a diverse of topics, depending on the project of each individual student
