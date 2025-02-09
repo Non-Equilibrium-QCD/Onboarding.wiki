@@ -6,8 +6,6 @@
 ## Reviews 
 
 
-## Seminal Papers
-
 ## Interesting Articles
 
 
