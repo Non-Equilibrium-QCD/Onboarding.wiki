@@ -1,1 +1,1 @@
-[[Heavy-Ions|heavy-ion-collisions]]
+[[Heavy-Ions|Heavy-Ion-Collisions]]
