@@ -17,6 +17,7 @@ Lecture Notes on Nonequilibrium Physics by Noicolas Borghini: [Nonequilibrium.pd
 # Criticality
 ## Books
 [Critical dynamics : a field theory approach to equilibrium and non-equilibrium scaling behavior](https://doi.org/10.1017/CBO9781139046213) - Uwe Täuber.
+
 [Elements of phase transitions and critical phenomena](https://eu04.alma.exlibrisgroup.com/view/uresolver/49HBZ_BIE/openurl?u.ignore_date_coverage=true&portfolio_pid=53350760960006442&Force_direct=true) - Hidetoshi Nishimori, Gerardo Ortiz.
 
 # Functional Renormalization Group
