@@ -12,7 +12,7 @@ Sören's Slides on Heavy Ion Collisions: [SSHeavyIonLectures.pdf](https://github
 ## Interesting Articles
 
 # Kinetic Theory
-Lecture Notes on Nonequilibrium Physics by Noicolas Borghini: [Nonequilibrium.pdf](https://www.physik.uni-bielefeld.de/~borghini/Teaching/Nonequilibrium/Nonequilibrium.pdf)
+Lecture Notes on Nonequilibrium Physics by Nicolas Borghini: [Nonequilibrium.pdf](https://www.physik.uni-bielefeld.de/~borghini/Teaching/Nonequilibrium/Nonequilibrium.pdf)
 
 # Criticality
 ## Books
