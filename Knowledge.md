@@ -6,7 +6,8 @@
 ## Reviews 
 
 ## Summer School Lecture Notes 
-[SSHeavyIonLectures.pdf](https://github.com/user-attachments/files/18731431/SSHeavyIonLectures.pdf)
+
+Sören's Slides on Heavy Ion Collisions: [SSHeavyIonLectures.pdf](https://github.com/user-attachments/files/18731431/SSHeavyIonLectures.pdf)
 
 ## Interesting Articles
 
