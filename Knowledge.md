@@ -21,3 +21,6 @@ Lecture Notes on Nonequilibrium Physics by Nicolas Borghini: [Nonequilibrium.pdf
 [Elements of phase transitions and critical phenomena](https://eu04.alma.exlibrisgroup.com/view/uresolver/49HBZ_BIE/openurl?u.ignore_date_coverage=true&portfolio_pid=53350760960006442&Force_direct=true) - Hidetoshi Nishimori, Gerardo Ortiz.
 
 # Functional Renormalization Group
+[Non-perturbative renormalization flow in quantum field theory and statistical physics] (https://www.sciencedirect.com/science/article/pii/S0370157301000989) - Berges, Tetradis, Wetterich
+
+[The nonperturbative functional renormalization group and its applications] (https://arxiv.org/abs/2006.04853) - Dupuis, Eichhorn, Metzner, Pawlowski, Tissier, Wschebor
