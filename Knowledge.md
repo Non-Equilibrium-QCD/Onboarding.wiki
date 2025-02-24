@@ -5,8 +5,12 @@
 
 ## Reviews 
 
-HIC: The Big Picture, and the Big Questions: [arXiv](https://arxiv.org/abs/1802.04801)
-Initial State and Thermalization [arXiv](https://arxiv.org/pdf/1908.02113)
+
+Heavy-Ion Collisions: The Big Picture, and the Big Questions:  -- vdSchee, Rajagopal, Busza [arXiv](https://arxiv.org/abs/1802.04801)
+
+Initial State and Thermalization -- Teaney, Schlichting [arXiv](https://arxiv.org/pdf/1908.02113)
+
+QCD Thermalisation -- Berges, Mazeliauskas, Heller, Venugopalan [arXiv] (https://arxiv.org/pdf/2005.12299)
 
 EFTs for nuclei at high energies- Garcia-Montero, Schlichting [arXiv](https://arxiv.org/abs/2502.09721)
 ## Summer School Lecture Notes 
