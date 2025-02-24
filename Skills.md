@@ -3,6 +3,23 @@
 
 ## Bash/Terminal
 
+ls
+pwd
+cd
+mv
+mkdir
+scp
+rsync (Yannik)
+head
+tail
+grep
+cat
+less
+
+rm
+
+open (MacOs)
+
 ## C++
 
 ### Coding
@@ -24,3 +41,5 @@
 ## Python
 
 -- Mattis
+
+## Cluster PC2
