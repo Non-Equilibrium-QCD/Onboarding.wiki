@@ -29,6 +29,10 @@ less
 
 rm
 
+clear
+
+source
+
 open (MacOs)
 
 ## C++
