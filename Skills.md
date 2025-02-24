@@ -20,9 +20,9 @@ scp (Baochi)
 
 rsync (Yannik)
 
-head shows the first 10 lines of a file (head -n 5 file.txt -- shows first 5 lines)
+head -- shows the first 10 lines of a file (head -n 5 file.txt -- shows first 5 lines)
 
-tail shows the last 10 lines of a file (analogous)
+tail -- shows the last 10 lines of a file (analogous)
 
 grep (Freddy)
 
