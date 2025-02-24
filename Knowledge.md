@@ -20,14 +20,14 @@ Sören's Slides on Heavy Ion Collisions: [SSHeavyIonLectures.pdf](https://github
 
 Hydrodynamics -- Kovtun [arXiv](https://arxiv.org/pdf/1205.5040)
 
-## Thesis 
+## Theses 
 
  [Master Thesis](https://github.com/Non-Equilibrium-QCD/Onboarding-Private/tree/main/MasterThesis)
 
 # Kinetic Theory
 Lecture Notes on Nonequilibrium Physics by Nicolas Borghini: [Nonequilibrium.pdf](https://www.physik.uni-bielefeld.de/~borghini/Teaching/Nonequilibrium/Nonequilibrium.pdf)
 
-## Thesis 
+## Theses 
 
  [Master Thesis](https://github.com/Non-Equilibrium-QCD/Onboarding-Private/tree/main/MasterThesis)
 
@@ -38,7 +38,7 @@ Lecture Notes on Nonequilibrium Physics by Nicolas Borghini: [Nonequilibrium.pdf
 
 [Elements of phase transitions and critical phenomena](https://eu04.alma.exlibrisgroup.com/view/uresolver/49HBZ_BIE/openurl?u.ignore_date_coverage=true&portfolio_pid=53350760960006442&Force_direct=true) - Hidetoshi Nishimori, Gerardo Ortiz.
 
-## Thesis 
+## Theses 
 
  [Master Thesis](https://github.com/Non-Equilibrium-QCD/Onboarding-Private/tree/main/MasterThesis)
 
@@ -47,6 +47,6 @@ Lecture Notes on Nonequilibrium Physics by Nicolas Borghini: [Nonequilibrium.pdf
 
 [The nonperturbative functional renormalization group and its applications](https://arxiv.org/abs/2006.04853) - Dupuis, Eichhorn, Metzner, Pawlowski, Tissier, Wschebor
 
-## Thesis 
+## Theses 
 
  [Master Thesis](https://github.com/Non-Equilibrium-QCD/Onboarding-Private/tree/main/MasterThesis)
