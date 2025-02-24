@@ -36,7 +36,14 @@ clear -- clears the terminal screen (Ctrl + L -- alternative shortcut to clear t
 
 source (Jie)
 
-tar (Oscar)
+tar: The tar command (short for tape archive) is used to create, extract, and manage archive files.
+
+`tar [options] [archive-file] [file or directory to archive]`
+<head></head>
+-c | Create a new archive
+-x |	Extract files from an archive
+-v |	Verbose mode (show progress)
+-f |	Specify the filename of the archive
 
 find (Freddy)
 
