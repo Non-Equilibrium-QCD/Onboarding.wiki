@@ -3,7 +3,9 @@
 
 ## Bash/Terminal
 
-## Makefiles
+## C++
+### Coding
+### Compiling & Makefiles
 
 ## Gnuplot
 
