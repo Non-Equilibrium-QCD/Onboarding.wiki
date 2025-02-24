@@ -8,7 +8,7 @@ Stop execution Ctrl+C
 
 **ls ** -- Show content of directory | Useful options: -lh,-a
 
-pwd (Feng)
+pwd -- prints the current working directory (pwd -P -- shows the physical path, resolving symbolic links)
 
 cd (Jie)
 
@@ -32,7 +32,7 @@ less (Yannik)
 
 rm (Cedric) -- Be careful! It is really gone.
 
-clear (Feng)
+clear -- clears the terminal screen (Ctrl + L -- alternative shortcut to clear the screen)
 
 source (Jie)
 
