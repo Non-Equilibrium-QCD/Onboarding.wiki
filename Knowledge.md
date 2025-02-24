@@ -5,6 +5,7 @@
 
 ## Reviews 
 
+EFTs for nuclei at high energies- Garcia-Montero, Schlichting [arXiv](https://arxiv.org/abs/2502.09721)
 ## Summer School Lecture Notes 
 
 Sören's Slides on Heavy Ion Collisions: [SSHeavyIonLectures.pdf](https://github.com/user-attachments/files/18731431/SSHeavyIonLectures.pdf)
