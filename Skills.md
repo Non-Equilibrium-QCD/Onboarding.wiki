@@ -40,8 +40,8 @@ tar: The tar command (short for tape archive) is used to create, extract, and ma
 
 `tar [options] [archive-file] [file or directory to archive]`
 <head></head>
--c | Create a new archive
--x |	Extract files from an archive
+-c | Create a new archive\\
+-x |	Extract files from an archive\\
 -v |	Verbose mode (show progress)
 -f |	Specify the filename of the archive
 
