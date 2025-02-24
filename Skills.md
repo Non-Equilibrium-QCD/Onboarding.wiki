@@ -1,9 +1,13 @@
 # Skills
 
+General advice --help
+
+Stop execution Ctrl+C
 
 ## Bash/Terminal
 
-ls
+ls -- Show content of directory
+Useful options: -lh,-a
 
 pwd
 
