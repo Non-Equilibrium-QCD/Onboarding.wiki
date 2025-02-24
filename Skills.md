@@ -33,6 +33,10 @@ clear
 
 source
 
+tar
+
+find
+
 open (MacOs)
 
 ## C++
