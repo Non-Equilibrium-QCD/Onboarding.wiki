@@ -5,6 +5,9 @@
 
 ## Reviews 
 
+
+Initial State and Thermalization [arXiv](https://arxiv.org/pdf/1908.02113)
+
 EFTs for nuclei at high energies- Garcia-Montero, Schlichting [arXiv](https://arxiv.org/abs/2502.09721)
 ## Summer School Lecture Notes 
 
