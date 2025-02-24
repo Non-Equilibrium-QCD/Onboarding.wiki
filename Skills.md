@@ -6,42 +6,41 @@ Stop execution Ctrl+C
 
 ## Bash/Terminal
 
-ls -- Show content of directory
-Useful options: -lh,-a
+**ls ** -- Show content of directory | Useful options: -lh,-a
 
-pwd
+pwd (Feng)
 
-cd
+cd (Jie)
 
-mv
+mv (Cedric)
 
-mkdir
+mkdir (Freddy)
 
-scp
+scp (Baochi)
 
 rsync (Yannik)
 
-head
+head (Mika)
 
-tail
+tail (Mika)
 
-grep
+grep (Freddy)
 
-cat
+cat (Baochi)
 
-less
+less (Yannik)
 
-rm
+rm (Cedric) -- Be careful! It is really gone.
 
-clear
+clear (Feng)
 
-source
+source (Jie)
 
-tar
+tar (Oscar)
 
-find
+find (Freddy)
 
-open (MacOs)
+open (MacOs) (Soeren)
 
 ## C++
 
