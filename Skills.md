@@ -10,7 +10,7 @@ Stop execution Ctrl+C
 
 pwd -- prints the current working directory (pwd -P -- shows the physical path, resolving symbolic links)
 
-cd (Jie)
+cd (Jie) -- change the current directory to destination directory (e.g. cd /home; "cd .." -- go to the parent directory; "cd -" -- go back to the last visited directory)
 
 mv (Cedric)
 
