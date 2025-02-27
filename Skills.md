@@ -74,7 +74,7 @@ Commands are specified (indented by tabs) underneath their target (see below).
 Targets are also called rules.  
 Run specific targets by giving the name as an argument: `make target` or `make some_other_taget`.  
 
-A simple Makefile that builds a C++ executable named *progam* could look like this:
+A simple Makefile that builds a C++ executable named *program* could look like this:
 ```
 target:
 	g++ -o program src/*.cpp
