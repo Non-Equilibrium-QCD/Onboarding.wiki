@@ -29,7 +29,7 @@ cat (Baochi)
 **less** -- displays text and allows scrolling (arrow keys, page up/down, home/end) through a file or terminal output.  
 Usage:  
 Either directly pass a filename: `less big_file.txt`  
-or pipe into the command:`cat big_file.txt | less`  
+or pipe into the command: `cat big_file.txt | less`  
 You can quit less by pressing `q`.  
 Especially useful when used with other commands that have long output (for example `ls --help | less`).
 
