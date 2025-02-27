@@ -77,7 +77,7 @@ Run specific targets by giving the name as an argument: `make target` or `make s
 A simple Makefile that builds a C++ executable named *progam* could look like this:
 ```
 target:
-    g++ -o program src/*.cpp
+	g++ -o program src/*.cpp
 ```
 Just running `make` or `make target` would build the entire program without having to type the `g++ [...]` command every time.
 
