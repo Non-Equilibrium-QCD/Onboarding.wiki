@@ -18,8 +18,6 @@ mkdir (Freddy)
 
 scp (Baochi)
 
-rsync (Yannik)
-
 head -- shows the first 10 lines of a file (head -n 5 file.txt -- shows first 5 lines)
 
 tail -- shows the last 10 lines of a file (analogous)
@@ -28,7 +26,12 @@ grep (Freddy)
 
 cat (Baochi)
 
-less (Yannik)
+**less** -- displays text and allows scrolling (arrow keys, page up/down, home/end) through a file or terminal output.  
+Usage:  
+Either directly pass a filename: `less big_file.txt`  
+or pipe into the command:`cat big_file.txt | less`  
+You can quit less by pressing `q`.  
+Especially useful when used with other commands that have long output (for example `ls --help | less`).
 
 rm (Cedric) -- Be careful! It is really gone.
 
