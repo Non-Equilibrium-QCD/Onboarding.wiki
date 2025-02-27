@@ -115,7 +115,7 @@ print_something:
 	@echo 'Here, we only see the output because we prepended a @'
 
 build:
-	$(CXX) -o $(programname) $(SRC) $(CXXFLAGS)
+	$(CXX) -o $(programname) $(SRC) $(CXXFLAGS)  # accessing the variables defined above
 
 is_one:
 	@echo $(TEXT)
