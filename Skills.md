@@ -146,7 +146,8 @@ Scientific computing
 
 Example script:
 
-`import numpy as np
+```python
+import numpy as np
 import scipy.optimize as opt
 import matplotlib.pyplot as plt
 
@@ -192,7 +193,6 @@ plt.ylabel('y')
 plt.legend()
 plt.title('Linear Fit using scipy.optimize')
 plt.show()
-`
-
+```
 
 ## Cluster PC2
