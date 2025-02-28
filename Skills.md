@@ -195,4 +195,10 @@ plt.title('Linear Fit using scipy.optimize')
 plt.show()
 ```
 
+Output:
+```
+Fitted parameters: a = 2.27 ± 0.08, b = 3.15 ± 0.50
+```
+![grafik](https://github.com/user-attachments/assets/7e8d1e86-af10-4a9e-81e7-ec6611c652e2)
+
 ## Cluster PC2
