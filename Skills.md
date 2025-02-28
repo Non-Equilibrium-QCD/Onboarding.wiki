@@ -128,6 +128,8 @@ Try `make is_one INPUT=1` and `make is_one INPUT=anything`. This lets you pass v
 
 ## Gnuplot
 
+[Documentation with Demos](https://gnuplot.sourceforge.net/demo_6.0/)
+
 Example script:
 
 ```gnuplot
