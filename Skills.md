@@ -1,5 +1,7 @@
 # Skills
 
+## General
+
 Alessandro Sciarra [Alessandro Sciarra's GitHub Repositories](https://github.com/AxelKrypton?tab=repositories) has slides for clean coding, Bash, C++, Git, etc.
 
 ## Bash/Terminal
@@ -130,6 +132,67 @@ Try `make is_one INPUT=1` and `make is_one INPUT=anything`. This lets you pass v
 
 ## Python
 
+Data Management
+
+For importing data from files and general mathematical operations, we recommend to use NumPy and NumPy Arrays. Simple examples and a beginner's guide can be found in the [Numpy Documentation](https://numpy.org/doc/stable/)
+
+Plotting
+
 For a large library of plotting examples, see the [Matplotlib Documentation](https://matplotlib.org/stable/gallery/index.html)
+
+Scientific computing
+
+[SciPy](https://docs.scipy.org/doc/scipy/tutorial/index.html#user-guide) has routines for numerical Fourier transforms, integration, interpolation, linear algebra, optimization, statistics, etc.
+
+Example script:
+
+`import numpy as np
+import scipy.optimize as opt
+import matplotlib.pyplot as plt
+
+# Generate synthetic data
+np.random.seed(0)
+x_data = np.linspace(0, 10, 20)
+y_data = 2.5 * x_data + 1.0 + np.random.normal(scale=2.0, size=x_data.shape)
+y_errors = np.abs(np.random.normal(scale=1.0, size=y_data.shape)) + 0.5  # Random errors with a minimum value
+
+# Save data to file
+np.savetxt("data.txt", np.column_stack((x_data, y_data, y_errors)))
+
+# Load data from file
+data = np.loadtxt("data.txt")
+x_data = data[:, 0]
+y_data = data[:, 1]
+y_errors = data[:, 2]
+
+def linear_model(x, a, b):
+    return a * x + b
+
+# Initial parameter estimates
+p0 = [1.0, 1.0]
+
+# Fit the data using scipy's curve_fit
+params, covariance = opt.curve_fit(linear_model, x_data, y_data, sigma=y_errors, absolute_sigma=True, p0=p0)
+a_fit, b_fit = params
+errors = np.sqrt(np.diag(covariance))
+a_err, b_err = errors
+
+# Print fit parameters
+print(f"Fitted parameters: a = {a_fit:.2f} ± {a_err:.2f}, b = {b_fit:.2f} ± {b_err:.2f}")
+
+# Generate fitted line
+x_fit = np.linspace(0, 10, 1000)
+y_fit = linear_model(x_fit, a_fit, b_fit)
+
+# Plot the data with error bars and the fitted line
+plt.errorbar(x_data, y_data, yerr=y_errors, fmt='o', label='Data', color='red', capsize=5)
+plt.plot(x_fit, y_fit, label='Fit', color='blue')
+plt.xlabel('x')
+plt.ylabel('y')
+plt.legend()
+plt.title('Linear Fit using scipy.optimize')
+plt.show()
+`
+
 
 ## Cluster PC2
