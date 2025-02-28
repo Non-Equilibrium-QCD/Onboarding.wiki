@@ -128,7 +128,79 @@ Try `make is_one INPUT=1` and `make is_one INPUT=anything`. This lets you pass v
 
 ## Gnuplot
 
--- Freddy, Jens
+Example script:
+
+```gnuplot
+# Reset the session to clear any previous settings
+# Set the terminal to display the plot
+reset session
+set terminal qt 1
+#set terminal wxt 1 # use this in Windows
+
+# Initial values for the parameters of the linear fit
+m = -0.0004
+b = 7
+f(x) = m*x + b
+
+# Fit the linear model to the log-transformed data (log of y-values)
+fit [300:11000] f(x) "FreqCounts1.dat" u 1:(log($2)) via m, b
+
+# Set labels and ranges for the plot of the logarithmic data
+set xlabel "Zerfallszeit [ns]"
+set ylabel "log(Anzahl Zerfälle)"
+set xrange [-400:20400]
+set yrange [9:15]
+set xtics 2000
+set mxtics 2
+set grid
+
+# Plot the data with log transformation of the y-values
+plot "FreqCounts1.dat" u 1:(log($2)) lc rgb "blue" pt 2 title "Daten"
+rep [300:11000] f(x) lc rgb "red" title "Linearer Fit"
+rep [11000:20000] f(x) dt 3 lc rgb "red" notitle
+
+# Output the plot as a PDF
+set terminal pdf size 15cm, 10cm enhanced font "Arial, 12"
+set output "vertlog.pdf"
+rep
+set output
+
+# Open a second terminal for the exponential fit
+set terminal qt 2
+#set terminal wxt 2 # use this in Windows
+
+# Define the exponential decay function using parameters derived from the linear fit
+c = exp(b) 
+d = -m     
+f_exp(x) = c * exp(-d * x)
+
+# Fit the exponential model to the non-logarithmic data, using errors (column 3)
+fit f_exp(x) "FreqCounts1.dat" using 1:2:3 via c, d
+
+# Set labels and ranges for the exponential fit plot
+set xlabel "Zerfallszeit [ns]"
+set ylabel "Anzahl Zerfälle"
+set xrange [-400:20400]
+set yrange [0:1.5e6]
+set xtics 2000
+set mxtics 2
+set grid
+
+# Plot the non-log data with error bars and the exponential fit
+plot "FreqCounts1.dat" using 1:2:3 with ye lc rgb "blue" pt 2 title "Daten", \
+     f_exp(x) lc rgb "red" title "Exponential Fit"
+
+# Output the plot as a PDF
+set terminal pdf size 15cm, 10cm enhanced font "Arial, 12"
+set output "exp_fit.pdf"
+rep
+set output
+```
+
+Outputs
+
+![grafik](https://github.com/user-attachments/assets/14bc359f-2d17-4af8-9a4c-e31b0ed1a25f)
+![grafik](https://github.com/user-attachments/assets/06b008f4-9ba1-4dc6-86f4-2a7f99d03bfc)
 
 ## Python
 
