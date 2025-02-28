@@ -1,10 +1,12 @@
 # Skills
 
+Alessandro Sciarra [Alessandro Sciarra's GitHub Repositories](https://github.com/AxelKrypton?tab=repositories) has slides for clean coding, Bash, C++, Git, etc.
+
+## Bash/Terminal
+
 General advice --help
 
 Stop execution Ctrl+C
-
-## Bash/Terminal
 
 **ls ** -- Show content of directory | Useful options: -lh,-a
 
@@ -59,8 +61,6 @@ open (MacOs) (Soeren)
 
 ### Coding
 -- Some Intro Stuff (Lisa)
-
--- Alessandro's Slides (Mattis)
 
 
 ### Compiling & Makefiles
@@ -130,6 +130,6 @@ Try `make is_one INPUT=1` and `make is_one INPUT=anything`. This lets you pass v
 
 ## Python
 
--- Mattis
+For a large library of plotting examples, see the [Matplotlib Documentation](https://matplotlib.org/stable/gallery/index.html)
 
 ## Cluster PC2
