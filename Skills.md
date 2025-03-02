@@ -38,9 +38,8 @@ or pipe into the command: `cat big_file.txt | less`
 You can quit less by pressing `q`.  
 Especially useful when used with other commands that have long output (for example `ls --help | less`).
 
-rm -- Removes a single or multiple files:                         rm file1 file2 etc.  
-You can also delete folders and all their components recursively: rm -r Folder/
-
+rm -- Removes a single or multiple files:                         rm file1 file2 etc.   
+You can also delete folders and all their components recursively: rm -r Folder/ 
 Be careful! This cannot be undone!
 
 clear -- clears the terminal screen (Ctrl + L -- alternative shortcut to clear the screen)
