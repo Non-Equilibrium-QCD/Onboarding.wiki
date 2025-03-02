@@ -16,7 +16,8 @@ pwd -- prints the current working directory (pwd -P -- shows the physical path, 
 
 cd (Jie) -- Change the current directory to destination directory (e.g. cd /home; "cd .." -- go to the parent directory; "cd -" -- go back to the last visited directory)
 
-mv (Cedric)
+mv -- Moves a file or directory to a given destination: mv [options] FILE/DIRECTORY DESTINATION
+You can also rename files in this way:                  mv old_file.txt new_file.txt
 
 mkdir (Freddy)
 
@@ -37,7 +38,9 @@ or pipe into the command: `cat big_file.txt | less`
 You can quit less by pressing `q`.  
 Especially useful when used with other commands that have long output (for example `ls --help | less`).
 
-rm (Cedric) -- Be careful! It is really gone.
+rm -- Removes a single or multiple files:                         rm file1 file2 etc.
+You can also delete folders and all their components recursively: rm -r Folder/
+Be careful! This cannot be undone!
 
 clear -- clears the terminal screen (Ctrl + L -- alternative shortcut to clear the screen)
 
