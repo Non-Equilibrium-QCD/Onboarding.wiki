@@ -73,6 +73,8 @@ open (MacOs) (Soeren)
 
 ### Coding
 -- Some Intro Stuff (Lisa)
+useful for looking up basic commands: https://www.codecademy.com/resources/cheatsheets/language/c-plus-plus
+that website also offers some free courses that can be helpful for beginners to learn basic skills in c++.
 
 
 ### Compiling & Makefiles
