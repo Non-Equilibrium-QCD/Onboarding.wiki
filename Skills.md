@@ -22,9 +22,11 @@ You can also rename files in this way:                  mv old_file.txt new_file
 mkdir -- creates a new directory/folder (e.g. "mkdir dataFiles" creates a directory called dataFiles)
 
 scp -- similar to 'cp' command in a local system, 'scp' is used to transfer files or directories with a remote server.
+
 `scp [options] source destination`
-Here source/destination can be local (/path/to/file) or remote (user@host:/path).
-Common Options:
+
+Here source/destination can be local (/path/to/file) or remote (user@host:/path). Common Options:
+
     * -r: Copy directories recursively.
     * -P [port]: Specify a custom SSH port (default: 22).
 
