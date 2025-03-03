@@ -29,7 +29,7 @@ tail -- shows the last 10 lines of a file (analogous)
 
 grep -- is a command to search for specific strings/words in a text file (e.g. say we have a file called "members.txt" which has the names and some info of our group's members, then "grep 'Schlichting' members.txt" returns the line with Sören's info)
 
-cat (Baochi)
+cat -- is used to display file content ' cat filename '.  If you want to edit it, try 'vim' or 'nano' instead.
 
 **less** -- displays text and allows scrolling (arrow keys, page up/down, home/end) through a file or terminal output.  
 Usage:  
