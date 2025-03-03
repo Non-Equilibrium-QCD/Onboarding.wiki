@@ -1,4 +1,4 @@
-# Tools
+# Basic Tools
 
 ## Linux Subsystem
 
@@ -9,5 +9,8 @@ If have a Windows computer, it is best to install the Linux Subsystem. We recomm
 ### Autopilot
 
 ### APT-GET
+
+Every software on the Linux subsystem can be installed with apt-get install ... Just google for further instructions.
+
 
  
