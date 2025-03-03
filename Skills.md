@@ -345,7 +345,7 @@ rm gnuplotScript.plot
 
 ![image](https://github.com/user-attachments/assets/6525131f-f8e8-42af-85b7-a29c87b747f4)
 
-You can download the [folder](Skills/gnuplotFromBashScriptDemo) including the data files to recreate this plot.
+You can download the [folder](https://github.com/Non-Equilibrium-QCD/Onboarding/tree/main/Skills/gnuplotFromBashScriptDemo) including the data files to recreate this plot.
 
 ## Python
 
