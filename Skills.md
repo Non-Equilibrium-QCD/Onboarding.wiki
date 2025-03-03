@@ -343,6 +343,8 @@ gnuplot gnuplotScript.plot
 rm gnuplotScript.plot
 ```
 
+![image](https://github.com/user-attachments/assets/6525131f-f8e8-42af-85b7-a29c87b747f4)
+
 ## Python
 
 Data Management
