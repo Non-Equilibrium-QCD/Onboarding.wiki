@@ -19,7 +19,7 @@ cd (Jie) -- Change the current directory to destination directory (e.g. cd /home
 mv -- Moves a file or folder to a given destination: mv [options] DIRECTORY DESTINATION  
 You can also rename files in this way:                  mv old_file.txt new_file.txt 
 
-mkdir (Freddy)
+mkdir -- creates a new directory/folder (e.g. "mkdir dataFiles" creates a directory called dataFiles)
 
 scp (Baochi)
 
@@ -27,7 +27,7 @@ head -- shows the first 10 lines of a file (head -n 5 file.txt -- shows first 5 
 
 tail -- shows the last 10 lines of a file (analogous)
 
-grep (Freddy)
+grep -- is a command to search for specific strings/words in a text file (e.g. say we have a file called "members.txt" which has the names and some info of our group's members, then "grep 'Schlichting' members.txt" returns the line with Sören's info)
 
 cat (Baochi)
 
@@ -58,7 +58,7 @@ With options:
 * -f |	Specify the filename of the archive
 * -z |  Compress the archive using gzip (.tar.gz or .tgz)
 
-find (Freddy)
+find -- searches for for files in the current directory, for example by part of their name (e.g. "find '.txt'" will show all text files in the current directory)
 
 open (MacOs) (Soeren)
 
