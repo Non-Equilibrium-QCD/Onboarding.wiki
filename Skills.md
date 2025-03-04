@@ -76,6 +76,8 @@ open (MacOs) (Soeren)
 useful for looking up basic commands: https://www.codecademy.com/resources/cheatsheets/language/c-plus-plus
 that website also offers some free courses that can be helpful for beginners to learn basic skills in c++.
 
+**Video Tutorials**  
+* [This (german only) video series on Youtube](https://www.youtube.com/watch?v=ETAEYfSeDGc&list=PL58qjcU5nk8tzPn77IDRLpj_kL1IxmT_2) introduces the basics of C++ quite well. Skip through some of the first episodes if you do not want to use Microsoft Visual Studio (Visual Studio != Visual Studio Code).
 
 ### Compiling & Makefiles
 
