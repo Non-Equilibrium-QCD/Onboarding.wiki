@@ -89,7 +89,7 @@ Targets are also called rules.
 Run specific targets by giving the name as an argument: `make target` or `make some_other_taget`.  
 
 A simple Makefile that builds a C++ executable named *program* could look like this:
-```
+```Makefile
 target:
 	g++ -o program src/*.cpp
 ```
@@ -98,7 +98,7 @@ Just running `make` or `make target` would build the entire program without havi
 You can run more or less any available command, for example to make directories that will be needed by the program (see example below).  
 
 A more thorough example could then look like this:
-```
+```Makefile
 # comments with hash symbol
 
 # variables that can be accessed later
