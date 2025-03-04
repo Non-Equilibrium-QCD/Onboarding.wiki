@@ -43,7 +43,7 @@ Usage:
 Either directly pass a filename: `less big_file.txt`  
 or pipe into the command: `cat big_file.txt | less`  
 You can quit less by pressing `q`.  
-Especially useful when used with other commands that have long output (for example `ls --help | less`).
+Especially useful when used with other commands that have long output (for example `tar --help | less`).
 
 rm -- Removes a single or multiple files:                         rm file1 file2 etc.   
 You can also delete folders and all their components recursively: rm -r Folder/   
@@ -79,16 +79,58 @@ that website also offers some free courses that can be helpful for beginners to 
 
 ### Compiling & Makefiles
 
-**`g++`** Should we add a section about g++ as well?
+**Compiling C++ code with `g++` (or `clang++`)**  
+The compiler turns your C++ code into instructions that can be read by your computer.  
+Under Linux and Mac, you should chose either `g++` or `clang++`. `clang++`'s error messages are more readable, but this group mainly uses `g++`. The flags and options are pretty much exactly the same, so that you could use the two compilers interchangably. Just replace `g++` by `clang++` in the following examples and it *should* still work.  
+Most arguments (including the input files) can be placed in any order, with a few exceptions (mentioned below).
+```
+g++ [options] input_file1 [input_file2 ...]
+```
+
+Common options:
+* `-o <file>`
+    * `file` will be the name of the generated output file (usually your program)
+* `-O3`
+    * the `-O<X>` option (where `X` can be `0`, `1`, `2`, `3` (recommended), `fast` and a few others) tells to compiler to optimize the program
+    * use `-O0` or `-Og` when debugging
+* `-Wall`, `-Wextra`, `-Wpedantic`
+    * print warning messages for inaccuracies and possible mistakes in the code
+    * all 3 recommended
+* `-std=c++20`
+    * specifies which C++ standard to use
+    * you can replace `20` by `14` or `23` for example, but `20` is good in most cases
+* `-l<library>`
+    * use the library `library`
+    * examples: `-lgsl` to use [gsl](https://www.gnu.org/software/gsl/), `-lcuba` for [cuba](https://feynarts.de/cuba/), etc.
+    * these flags usually have to be placed to the right of input files
+* `-L<directory>`
+    * if a library (for example called `customlib`) is found at a non-standard location, set `directory` to that directory and then you can include the library with `-lcustomlib`
+* `-I<directory>`
+    * looks for header files (`.hpp` and `.h`) in `directory` and allows you to include them
+    * has to be placed to the left of source files (`.cpp`) if those source files include files from `directory`
+* `-fopenmp`
+    * if using [OpenMP](https://www.openmp.org/resources/)
+
+If you want to compile object files (`.o`) to link later, use the `-c` flag.  
+
+You can use the glob operator `*` to compile and link multiple files into a program without listing them all manually. In this case, the glob operator looks for any filenames that end with `.cpp` in a folder named `src/`:
+```shellscript
+g++ -o program src/*.cpp
+```
+
+A more complete example:
+```shellscript
+g++ -o program src/*.cpp -lgsl -Lexternal-libs -lcuba -O3 -Wextra -Wall -Wpedantic
+```
+If you do not want to type and run this long command every time, see the next chapter.
 
 **Makefiles and make**  
 `make` is usually used to execute scripts from a Makefile to compile and build programs.  
 When running `make`, it looks for a file named *Makefile* or *makefile* and then executes the commands in that file.  
-Commands are specified (indented by tabs) underneath their target (see below).  
-Targets are also called rules.  
-Run specific targets by giving the name as an argument: `make target` or `make some_other_taget`.  
+Commands are specified (indented by tabs, not spaces) underneath their target (see below). Targets are also called rules.  
+Run specific targets by giving the name as an argument: `make target` or `make some_other_taget`. If no target is specified, `make` will just run the first target in the file.
 
-A simple Makefile that builds a C++ executable named *program* could look like this:
+A simple Makefile that builds an executable named *program* from C++ code could look like this:
 ```Makefile
 target:
 	g++ -o program src/*.cpp
@@ -135,8 +177,7 @@ is_one:
 	@echo $(TEXT)
 ```
 Also read up on dependencies and `.PHONY`.  
-Try `make is_one INPUT=1` and `make is_one INPUT=anything`. This lets you pass values to the script by giving a variable a value, in this case the variable INPUT (name can be anything).  
-*Note:* Copying this script from the browser might not work because commands need to be indented with tabs (not spaces) and the browser might display tabs as spaces.
+Try `make is_one INPUT=1` and `make is_one INPUT=anything`. This lets you pass values to the script by giving a variable a value, in this case the variable `INPUT` (name can be anything).
 
 ## Gnuplot
 
