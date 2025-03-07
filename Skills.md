@@ -14,7 +14,7 @@ Stop execution Ctrl+C
 
 pwd -- prints the current working directory (pwd -P -- shows the physical path, resolving symbolic links)
 
-cd (Jie) -- Change the current directory to destination directory (e.g. cd /home; "cd .." -- go to the parent directory; "cd -" -- go back to the last visited directory)
+cd -- Change the current directory to destination directory (e.g. cd /home; "cd .." -- go to the parent directory; "cd -" -- go back to the last visited directory)
 
 mv -- Moves a file or folder to a given destination: mv [options] DIRECTORY DESTINATION  
 You can also rename files in this way:                  mv old_file.txt new_file.txt 
@@ -51,7 +51,7 @@ Be careful! This cannot be undone!
 
 clear -- clears the terminal screen (Ctrl + L -- alternative shortcut to clear the screen)
 
-source (Jie) -- Load environment variables from the configuration file( source ~/.bashrc[in linux] or ~/.bash_profile[in MacOS] )
+source -- Load environment variables from the configuration file( source ~/.bashrc[in linux] or ~/.bash_profile[in MacOS] )
 
 tar: The tar command (short for tape archive) is used to create, extract, and manage archive files.
 
