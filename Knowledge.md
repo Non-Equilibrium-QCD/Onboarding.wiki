@@ -17,7 +17,7 @@ EFTs for nuclei at high energies- Garcia-Montero, Schlichting [arXiv](https://ar
 ## Summer School Lecture Notes 
 
 Sören's Slides on Heavy Ion Collisions: [SSHeavyIonLectures.pdf](https://github.com/user-attachments/files/18731431/SSHeavyIonLectures.pdf)
-Short version on Youtube [https://www.youtube.com/watch?v=Qr4i1zGcNA4]
+[Short version on Youtube] (https://www.youtube.com/watch?v=Qr4i1zGcNA4)
 
 Hydrodynamics -- Kovtun [arXiv](https://arxiv.org/pdf/1205.5040)
 
