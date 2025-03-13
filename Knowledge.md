@@ -10,14 +10,14 @@ Heavy-Ion Collisions: The Big Picture, and the Big Questions:  -- vdSchee, Rajag
 
 Initial State and Thermalization -- Teaney, Schlichting [arXiv](https://arxiv.org/pdf/1908.02113)
 
-QCD Thermalisation -- Berges, Mazeliauskas, Heller, Venugopalan [arXiv] (https://arxiv.org/pdf/2005.12299)
+QCD Thermalisation -- Berges, Mazeliauskas, Heller, Venugopalan [arXiv](https://arxiv.org/pdf/2005.12299)
 
 EFTs for nuclei at high energies- Garcia-Montero, Schlichting [arXiv](https://arxiv.org/abs/2502.09721)
 
 ## Summer School Lecture Notes 
 
 Sören's Slides on Heavy Ion Collisions: [SSHeavyIonLectures.pdf](https://github.com/user-attachments/files/18731431/SSHeavyIonLectures.pdf)
-[Short version on Youtube] (https://www.youtube.com/watch?v=Qr4i1zGcNA4)
+[Short version on Youtube](https://www.youtube.com/watch?v=Qr4i1zGcNA4)
 
 Hydrodynamics -- Kovtun [arXiv](https://arxiv.org/pdf/1205.5040)
 
