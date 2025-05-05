@@ -35,6 +35,9 @@ Lecture Notes on Nonequilibrium Physics by Nicolas Borghini: [Nonequilibrium.pdf
 # Criticality
 
 ## Books
+[Phase transition dynamics](https://www.cambridge.org/core/books/phase-transition-dynamics/03717A24DB0264B7472497F05B119C67) - Akira Onuki
+(Chapter 6 about Model H).
+
 [Critical dynamics : a field theory approach to equilibrium and non-equilibrium scaling behavior](https://doi.org/10.1017/CBO9781139046213) - Uwe Täuber.
 
 [Elements of phase transitions and critical phenomena](https://eu04.alma.exlibrisgroup.com/view/uresolver/49HBZ_BIE/openurl?u.ignore_date_coverage=true&portfolio_pid=53350760960006442&Force_direct=true) - Hidetoshi Nishimori, Gerardo Ortiz.
