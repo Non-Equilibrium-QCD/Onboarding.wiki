@@ -181,6 +181,16 @@ is_one:
 Also read up on dependencies and `.PHONY`.  
 Try `make is_one INPUT=1` and `make is_one INPUT=anything`. This lets you pass values to the script by giving a variable a value, in this case the variable `INPUT` (name can be anything).
 
+
+### Running code & executing scripts
+To run your program (that we just build as explained in the sections above) under Linux (for example in WSL) and MacOS, you simply need to execute this (assuming that `program` is in the current directory):
+```shellscript
+./program
+```
+If you frequently run bash scripts, you should also look up on the "shebang". Just google for "bash script shebang". You can then also execute these scripts with `./script`. (This is also possible with python scripts.)  
+_Note: The file needs to be executable for this to work. Look up "linux/macos permissions". C++ programs will automatically be set to be executable by `g++/clang++`, but you might need to manually do that for scripts by executing `chmod +x script`._
+
+
 ## Gnuplot
 
 [Documentation with Demos](https://gnuplot.sourceforge.net/demo_6.0/)
