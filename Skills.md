@@ -166,7 +166,7 @@ all: setup print_something build	# a target's dependencies are specified after t
 # running "make all" would just run the dependencies (other targets)
 
 setup:
-	 mkdir -p data			# run commands, for example mkdir
+	mkdir -p data			# run commands, for example mkdir
 
 print_something:
 	echo 'Commands without a @ will be printed themselves when executed, as well as their output'
