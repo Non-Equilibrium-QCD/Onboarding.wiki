@@ -191,6 +191,42 @@ If you frequently run bash scripts, you should also look up on the "shebang". Ju
 _Note: The file needs to be executable for this to work. Look up "linux/macos permissions". C++ programs will automatically be set to be executable by `g++/clang++`, but you might need to manually do that for scripts by executing `chmod +x script`._
 
 
+## cuba integration library (installation)
+This works in Linux, and should also work on MacOS, but please correct this (or let someone know) if something does not work.  
+
+Install the numerical-integration library cuba as is explained in the following. You will then be able to include cuba header files in your C/C++ code with `#include <cuba>` and compile with the `-lgsl` flag.
+1. Go to [feynarts.de/cuba](https://feynarts.de/cuba) and download the most current tarball (or click this to download directly: [version 4.2.2](https://feynarts.de/cuba/Cuba-4.2.2.tar.gz)).  
+    _Note: The following steps will be done for version `4.2.2` as an example but you should use the most recent one available, if there are newer ones._
+
+2. _(optional)_ Verify the downloaded file:  
+    ```
+    md5sum Cuba-4.2.2.tar.gz
+    ```
+    This should print `a92897343027893ba2ec40dc15558b32 Cuba-4.2.2.tar.gz` for version `4.2.2`, as shown on the above-mentioned website.  
+    _Note: Different versions of cuba will, of course, show different hashes (the sequence of numbers and letters). With most open-source programs, these will be shown on the website that you download from._  
+
+3. Unpack and unzip the file:
+    ```
+    tar -xf Cuba-4.2.2.tar.gz
+    ```
+
+4. There should now be a directory with the name `Cuba-4.2.2`. Change into it:
+    ```
+    cd Cuba-4.2.2
+    ```
+
+5. Let cuba configure itself based on your system:
+    ```
+    ./configure
+    ```
+
+6. Actually install cuba:  
+    Installing globally will require `root`-user privileges as some files will be copied to directories that normal users only have read-access to.
+    ```
+    sudo make install
+    ```
+
+
 ## Gnuplot
 
 [Documentation with Demos](https://gnuplot.sourceforge.net/demo_6.0/)
