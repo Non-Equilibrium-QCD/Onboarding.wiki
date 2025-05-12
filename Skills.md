@@ -83,7 +83,7 @@ that website also offers some free courses that can be helpful for beginners to 
 
 **Compiling C++ code with `g++` (or `clang++`)**  
 The compiler turns your C++ code into instructions that can be read by your computer.  
-Under Linux and Mac, you should chose either `g++` or `clang++`. `clang++`'s error messages are more readable, but this group mainly uses `g++`. The flags and options are pretty much exactly the same, so that you could use the two compilers interchangably. Just replace `g++` by `clang++` in the following examples and it *should* still work.  
+Under Linux and Mac, you should chose either `g++` or `clang++`. `clang++`'s error messages are more readable, but this group mainly uses `g++`. The flags and options are pretty much exactly the same, so that you could use the two compilers interchangeably. Just replace `g++` by `clang++` in the following examples and it *should* still work.  
 Most arguments (including the input files) can be placed in any order, with a few exceptions (mentioned below).
 ```
 g++ [options] input_file1 [input_file2 ...]
