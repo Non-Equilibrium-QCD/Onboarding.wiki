@@ -194,7 +194,7 @@ _Note: The file needs to be executable for this to work. Look up "linux/macos pe
 ## cuba integration library (installation)
 This works on Linux, and should also work on MacOS, but please correct this (or let someone know) if something does not work.  
 
-Install the numerical-integration library cuba as is explained in the following. You will then be able to include cuba header files in your C/C++ code with `#include <cuba>` and compile with the `-lgsl` flag.
+Install the numerical-integration library cuba as is explained in the following. You will then be able to include cuba header files in your C/C++ code with `#include <cuba.h>` and compile with the `-lgsl` flag.
 1. Go to [feynarts.de/cuba](https://feynarts.de/cuba) and download the most current tarball (or click this to download directly: [version 4.2.2](https://feynarts.de/cuba/Cuba-4.2.2.tar.gz)).  
     _Note: The following steps will be done for version `4.2.2` as an example but you should use the most recent one available, if there are newer ones._
 
