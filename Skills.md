@@ -510,3 +510,10 @@ Fitted parameters: a = 2.27 ± 0.08, b = 3.15 ± 0.50
 ![grafik](https://github.com/user-attachments/assets/7e8d1e86-af10-4a9e-81e7-ec6611c652e2)
 
 ## Cluster PC2
+
+### Documentation
+
+Refer to the documentation:  
+https://portal.pc2.uni-paderborn.de/documentation
+
+It describes how the cluster works in general and also has examples for how to run jobs on it. Reading ior less entirely is recommended.
