@@ -183,7 +183,7 @@ Try `make is_one INPUT=1` and `make is_one INPUT=anything`. This lets you pass v
 
 
 ### Running code & executing scripts
-To run your program (that we just build as explained in the sections above) under Linux (for example in WSL) and MacOS, you simply need to execute this (assuming that `program` is in the current directory):
+To run your program (that we just built as explained in the sections above) under Linux (for example in WSL) and MacOS, you simply need to execute this (assuming that `program` is in the current directory):
 ```shellscript
 ./program
 ```
@@ -516,4 +516,4 @@ Fitted parameters: a = 2.27 ± 0.08, b = 3.15 ± 0.50
 Refer to the documentation:  
 https://portal.pc2.uni-paderborn.de/documentation
 
-It describes how the cluster works in general and also has examples for how to run jobs on it. Reading ior less entirely is recommended.
+It describes how the cluster works in general and also has examples for how to run jobs on it. Reading it more or less in its entirety is highly recommended.
